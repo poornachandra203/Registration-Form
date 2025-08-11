@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content =" width=device-width, intial-scale=1.0" />
+    <title>for validation</title>
+  </head>
+<body>
+<center>
+<h2>Registration form</h2>
+<label>Name:</label>
+<input type="text" id="name"/><br />
+
